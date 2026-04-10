@@ -6,3 +6,5 @@
 - Hosting on GitHub subjects free software to the arbitrary Terms of Service of a single corporation.
 - The platform requires running non-free JavaScript in the browser to access basic features.
 - Private repositories on GitHub are still "someone else's computer" and not truly private.
+
+I recommend either selfhosting your own git instance (using Forgejo, Gitea, or cgit) or using a trusted public instance like Codeberg or SourceHut.
